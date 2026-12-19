@@ -5,7 +5,7 @@ public class DBConnection {
 
     private static final String URL  = "jdbc:mysql://localhost:3306/movie_booking_system";
     private static final String USER = "root";
-    private static final String PASS = "bharani";   // change if your MySQL has a password
+    private static final String PASS = "2007";   // change if your MySQL has a password
 
     // Load driver once when class is first used
     static {

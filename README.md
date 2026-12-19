@@ -53,12 +53,12 @@ movie/
 3. **Compile the Project:**
    ```bash
    cd src
-   javac -cp ".;../lib/mysql-connector-j-9.6.0.jar" *.java
+   javac -encoding UTF-8 -cp ".;C:\Users\Darshaa\OneDrive\Desktop\movie\movie_ticket_booking_system\library\mysql-connector-j-9.4.0.jar" *.java
    ```
 
 4. **Run the Application:**
    ```bash
-   java -cp ".;../lib/mysql-connector-j-9.6.0.jar" Main
+   java -cp ".;C:\Users\Darshaa\OneDrive\Desktop\movie\movie_ticket_booking_system\library\mysql-connector-j-9.4.0.jar" Main
    ```
 
 ## Dependency Management
